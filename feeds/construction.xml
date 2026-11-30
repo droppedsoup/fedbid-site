@@ -1,7 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>New federal commercial construction bids</title><link>https://fedbid.us/trades/construction.html</link>
 <description>New federal contract opportunities from SAM.gov, by FedBid.us</description>
-<lastBuildDate>Sun, 29 Nov 2026 12:00:15 +0000</lastBuildDate><item><title>FY29 PN108808 Nonorganizational Vehicle Parking Garage at Tripler Army Medical Center on Oahu, Hawaii</title><link>https://sam.gov/opp/6352b135e0ce4a2b868d0dd1c5463d36/view</link>
+<lastBuildDate>Mon, 30 Nov 2026 12:00:10 +0000</lastBuildDate><item><title>N4008426R7500 DB RMAC FACILITY IMPROVEMENT AT NETDC, SAN ANTONIO, ZAMBALES, PHILIPPINES</title><link>https://sam.gov/opp/deb7be2c75f045f0b9cc14f9421e8228/view</link>
+<guid isPermaLink="false">deb7be2c75f045f0b9cc14f9421e8228</guid>
+<pubDate>Mon, 30 Nov 2026 11:00:25 +0000</pubDate>
+<description>Department of Defense - Zambales - NAICS 236220 - due Dec 18, 2026 - No Set aside used</description>
+</item><item><title>FY29 PN108808 Nonorganizational Vehicle Parking Garage at Tripler Army Medical Center on Oahu, Hawaii</title><link>https://sam.gov/opp/6352b135e0ce4a2b868d0dd1c5463d36/view</link>
 <guid isPermaLink="false">6352b135e0ce4a2b868d0dd1c5463d36</guid>
 <pubDate>Sat, 28 Nov 2026 11:00:23 +0000</pubDate>
 <description>Department of Defense - Location not listed - NAICS 236220 - due Dec 4, 2026</description>
@@ -197,8 +201,4 @@
 <guid isPermaLink="false">f2af796b70e54247a71e76f295db8821</guid>
 <pubDate>Wed, 25 Nov 2026 11:01:00 +0000</pubDate>
 <description>Department of Defense - Grand Forks Afb, ND - NAICS 236220 - due Dec 1, 2026 - Small Business Set Aside - Total</description>
-</item><item><title>BATTALION OPERATIONS FACILITY II HUMPHREYS ENGINEER CENTER, ALEXANDRIA, VIRGINIA</title><link>https://sam.gov/opp/f31d33c32582479aa972e776e5f3fc1f/view</link>
-<guid isPermaLink="false">f31d33c32582479aa972e776e5f3fc1f</guid>
-<pubDate>Wed, 25 Nov 2026 11:01:00 +0000</pubDate>
-<description>Department of Defense - Alexandria, VA - NAICS 236220 - due Dec 15, 2026</description>
 </item></channel></rss>

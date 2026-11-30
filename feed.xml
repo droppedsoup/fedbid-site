@@ -1,7 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>New federal bids (FedBid.us)</title><link>https://fedbid.us/bids.html</link>
 <description>New federal contract opportunities from SAM.gov, by FedBid.us</description>
-<lastBuildDate>Sun, 29 Nov 2026 12:00:15 +0000</lastBuildDate><item><title>NTX Energy Center Heaters, Fans &amp; Light Replacement</title><link>https://sam.gov/opp/25167cab36ad489a8c8ae4ec7b508517/view</link>
+<lastBuildDate>Mon, 30 Nov 2026 12:00:10 +0000</lastBuildDate><item><title>N4008426R7500 DB RMAC FACILITY IMPROVEMENT AT NETDC, SAN ANTONIO, ZAMBALES, PHILIPPINES</title><link>https://sam.gov/opp/deb7be2c75f045f0b9cc14f9421e8228/view</link>
+<guid isPermaLink="false">deb7be2c75f045f0b9cc14f9421e8228</guid>
+<pubDate>Mon, 30 Nov 2026 11:00:25 +0000</pubDate>
+<description>Department of Defense - Zambales - NAICS 236220 - due Dec 18, 2026 - No Set aside used</description>
+</item><item><title>Mission Enabling Enforcement Services (MEES) -IRS-CI</title><link>https://sam.gov/opp/8ff5fb6a83d743659ae963984eec7ce6/view</link>
+<guid isPermaLink="false">8ff5fb6a83d743659ae963984eec7ce6</guid>
+<pubDate>Mon, 30 Nov 2026 11:00:25 +0000</pubDate>
+<description>Department of the Treasury - DC - NAICS 541512 - due Dec 4, 2026</description>
+</item><item><title>NTX Energy Center Heaters, Fans &amp; Light Replacement</title><link>https://sam.gov/opp/25167cab36ad489a8c8ae4ec7b508517/view</link>
 <guid isPermaLink="false">25167cab36ad489a8c8ae4ec7b508517</guid>
 <pubDate>Sat, 28 Nov 2026 11:00:23 +0000</pubDate>
 <description>Department of Veterans Affairs - Dallas, TX - NAICS 238220 - due Dec 14, 2026 - Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)</description>
@@ -193,12 +201,4 @@
 <guid isPermaLink="false">b386ea67df7140299ed596116bbb7fc0</guid>
 <pubDate>Wed, 25 Nov 2026 11:01:00 +0000</pubDate>
 <description>Department of Veterans Affairs - Los Angeles, CA - NAICS 238220 - due Dec 1, 2026 - Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)</description>
-</item><item><title>Generator Maintenance Service</title><link>https://sam.gov/opp/c5147e98931e4531b0a0d4bd5595ead9/view</link>
-<guid isPermaLink="false">c5147e98931e4531b0a0d4bd5595ead9</guid>
-<pubDate>Wed, 25 Nov 2026 11:01:00 +0000</pubDate>
-<description>Department of Veterans Affairs - Hampton, VA - NAICS 238220 - due Dec 11, 2026 - Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)</description>
-</item><item><title>Air Conditioner Equipment</title><link>https://sam.gov/opp/f3ef94e2ecea42a8a230976796113389/view</link>
-<guid isPermaLink="false">f3ef94e2ecea42a8a230976796113389</guid>
-<pubDate>Wed, 25 Nov 2026 11:01:00 +0000</pubDate>
-<description>Department of State - Panama, PA-8 - NAICS 238220 - due Dec 14, 2026</description>
 </item></channel></rss>
