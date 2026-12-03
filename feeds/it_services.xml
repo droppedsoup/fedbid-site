@@ -1,7 +1,63 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>New federal IT services bids</title><link>https://fedbid.us/trades/it_services.html</link>
 <description>New federal contract opportunities from SAM.gov, by FedBid.us</description>
-<lastBuildDate>Wed, 02 Dec 2026 13:03:33 +0000</lastBuildDate><item><title>DHS Network Operations Security Center (NOSC) Network, Cloud, and Cyber Services (NCCS) 2.0</title><link>https://sam.gov/opp/2fc4214fd3754106ac745bf93a29369e/view</link>
+<lastBuildDate>Thu, 03 Dec 2026 15:34:49 +0000</lastBuildDate><item><title>Resource Patient Management System (RPMS) Services for the Red Lake Service Unit</title><link>https://sam.gov/opp/686b77df448649d8890eb6e9537a6013/view</link>
+<guid isPermaLink="false">686b77df448649d8890eb6e9537a6013</guid>
+<pubDate>Thu, 03 Dec 2026 15:34:46 +0000</pubDate>
+<description>Department of Health and Human Services - MN - NAICS 541519 - due Dec 16, 2026 - Indian Economic Enterprise</description>
+</item><item><title>SolarWinds Training and Configuration Support Services</title><link>https://sam.gov/opp/a6d41caee0984d11904a1d9b30b588da/view</link>
+<guid isPermaLink="false">a6d41caee0984d11904a1d9b30b588da</guid>
+<pubDate>Thu, 03 Dec 2026 15:34:46 +0000</pubDate>
+<description>Department of Defense - Newport, RI - NAICS 541519 - due Dec 8, 2026</description>
+</item><item><title>NVIDIA GPU Accelerator</title><link>https://sam.gov/opp/cf2cf908858d4301b80642204bb4b435/view</link>
+<guid isPermaLink="false">cf2cf908858d4301b80642204bb4b435</guid>
+<pubDate>Thu, 03 Dec 2026 15:34:46 +0000</pubDate>
+<description>Department of Defense - Marietta, GA - NAICS 541519 - due Dec 7, 2026 - Small Business Set Aside - Total</description>
+</item><item><title>Visitor Badging System (VBS) Enhancements</title><link>https://sam.gov/opp/195e8490b262403aa36684d050b62d05/view</link>
+<guid isPermaLink="false">195e8490b262403aa36684d050b62d05</guid>
+<pubDate>Thu, 03 Dec 2026 15:34:46 +0000</pubDate>
+<description>Department of Health and Human Services - Bethesda, MD - NAICS 541511 - due Dec 9, 2026 - No Set aside used</description>
+</item><item><title>USACE Aviation Program Office - Optic Application Development and Sustainment</title><link>https://sam.gov/opp/224e795a23c547338e5b1c7c18ea0094/view</link>
+<guid isPermaLink="false">224e795a23c547338e5b1c7c18ea0094</guid>
+<pubDate>Thu, 03 Dec 2026 15:34:46 +0000</pubDate>
+<description>Department of Defense - Redstone Arsenal, AL - NAICS 541511 - due Dec 16, 2026</description>
+</item><item><title>A--Digital Pesticide Labeling Platform Pilot</title><link>https://sam.gov/opp/4ab003869315453597c9a5de87948b59/view</link>
+<guid isPermaLink="false">4ab003869315453597c9a5de87948b59</guid>
+<pubDate>Thu, 03 Dec 2026 15:34:46 +0000</pubDate>
+<description>Environmental Protection Agency - Location not listed - NAICS 541519 - due Dec 15, 2026 - Small Business Set Aside - Total</description>
+</item><item><title>Air Force Operational Medicine Information Systems (AFOMIS)</title><link>https://sam.gov/opp/4b56c2cfcaa24b19b51a40ca170c41f8/view</link>
+<guid isPermaLink="false">4b56c2cfcaa24b19b51a40ca170c41f8</guid>
+<pubDate>Thu, 03 Dec 2026 15:34:46 +0000</pubDate>
+<description>Department of Defense - Wright Patterson Afb, OH - NAICS 541519 - due Dec 22, 2026 - Small Business Set Aside - Total</description>
+</item><item><title>Notice of Intent for Sole Source Award to Applied Research Associates, INC. for Mission Planning Support Tool Services at Whiteman AFB</title><link>https://sam.gov/opp/66b34bb21e5b43cfb35bad1ba5091e42/view</link>
+<guid isPermaLink="false">66b34bb21e5b43cfb35bad1ba5091e42</guid>
+<pubDate>Thu, 03 Dec 2026 15:34:46 +0000</pubDate>
+<description>Department of Defense - Whiteman Air Force Base, MO - NAICS 541511 - due Dec 17, 2026 - No Set aside used</description>
+</item><item><title>Joint Targeting Intelligence Modernization (JTIM) Transition and System Architecture Support Services</title><link>https://sam.gov/opp/7bd8deff5bfc474fa0fb1b9505a3c421/view</link>
+<guid isPermaLink="false">7bd8deff5bfc474fa0fb1b9505a3c421</guid>
+<pubDate>Thu, 03 Dec 2026 15:34:46 +0000</pubDate>
+<description>Department of Defense - Aberdeen Proving Ground, MD - NAICS 541512 - due Dec 4, 2026 - No Set aside used</description>
+</item><item><title>DA01--PACT ACT-Veteran Readiness and Employment (VR&amp;E) Product  Sustainment &amp; Enhancement Services (New contract) &amp; Optional  Task (VA-27-00012010)</title><link>https://sam.gov/opp/9f42709e18624f0e962166036c1b5abc/view</link>
+<guid isPermaLink="false">9f42709e18624f0e962166036c1b5abc</guid>
+<pubDate>Thu, 03 Dec 2026 15:34:46 +0000</pubDate>
+<description>Department of Veterans Affairs - Location not listed - NAICS 541512 - due Dec 14, 2026 - No Set aside used</description>
+</item><item><title>Polyspace Server, Client, and Access for Ada Software Code</title><link>https://sam.gov/opp/aa506a7d948749ee9b861b25e018088b/view</link>
+<guid isPermaLink="false">aa506a7d948749ee9b861b25e018088b</guid>
+<pubDate>Thu, 03 Dec 2026 15:34:46 +0000</pubDate>
+<description>Department of Defense - OK - NAICS 541519 - due Dec 9, 2026</description>
+</item><item><title>Integrated Biometrics System/Facial Recognition</title><link>https://sam.gov/opp/c8078d698bc647b2bd88af9b63b00817/view</link>
+<guid isPermaLink="false">c8078d698bc647b2bd88af9b63b00817</guid>
+<pubDate>Thu, 03 Dec 2026 15:34:46 +0000</pubDate>
+<description>Department of State - DC - NAICS 541511 - due Dec 11, 2026</description>
+</item><item><title>SPRPA127RWJ01 Synopsis/Solicitation</title><link>https://sam.gov/opp/cebc9df2efed4c25a2ed0d51411c3053/view</link>
+<guid isPermaLink="false">cebc9df2efed4c25a2ed0d51411c3053</guid>
+<pubDate>Thu, 03 Dec 2026 15:34:46 +0000</pubDate>
+<description>Department of Defense - Albuquerque, NM - NAICS 541512 - due Dec 18, 2026 - No Set aside used</description>
+</item><item><title>Aviation In Service</title><link>https://sam.gov/opp/d60c93fa710e4c2bb28c25cd7fba9a35/view</link>
+<guid isPermaLink="false">d60c93fa710e4c2bb28c25cd7fba9a35</guid>
+<pubDate>Thu, 03 Dec 2026 15:34:46 +0000</pubDate>
+<description>Department of Defense - Location not listed - NAICS 541512 - due Jan 12, 2027</description>
+</item><item><title>DHS Network Operations Security Center (NOSC) Network, Cloud, and Cyber Services (NCCS) 2.0</title><link>https://sam.gov/opp/2fc4214fd3754106ac745bf93a29369e/view</link>
 <guid isPermaLink="false">2fc4214fd3754106ac745bf93a29369e</guid>
 <pubDate>Wed, 02 Dec 2026 13:03:27 +0000</pubDate>
 <description>Department of Homeland Security - Springfield, VA - NAICS 541519 - due Dec 14, 2026 - No Set aside used</description>
@@ -93,10 +149,6 @@
 <guid isPermaLink="false">17878c50e7734edf9371b6c03f867aa5</guid>
 <pubDate>Sat, 28 Nov 2026 11:00:23 +0000</pubDate>
 <description>Department of Homeland Security - Washington, DC - NAICS 541512 - due Dec 11, 2026</description>
-</item><item><title>DA10--Enterprise Database Vulnerability Scanning Solution  Request For Information Amendment</title><link>https://sam.gov/opp/8bf8f1cc17024c52b4b890b8a9a9d680/view</link>
-<guid isPermaLink="false">8bf8f1cc17024c52b4b890b8a9a9d680</guid>
-<pubDate>Sat, 28 Nov 2026 11:00:23 +0000</pubDate>
-<description>Department of Veterans Affairs - Location not listed - NAICS 541519 - due Dec 2, 2026</description>
 </item><item><title>DE01--ECO Enterprise Service Desk (ESD) Consolidated Effort - RFI  (VA-27-00011677)</title><link>https://sam.gov/opp/3499e632489f4e38a7fb6ec34317761f/view</link>
 <guid isPermaLink="false">3499e632489f4e38a7fb6ec34317761f</guid>
 <pubDate>Thu, 26 Nov 2026 11:00:25 +0000</pubDate>
@@ -105,10 +157,6 @@
 <guid isPermaLink="false">643c2b54f36249989b91e821eb704344</guid>
 <pubDate>Thu, 26 Nov 2026 11:00:25 +0000</pubDate>
 <description>General Services Administration - Washington, DC - NAICS 541519 - due Dec 20, 2026 - No Set aside used</description>
-</item><item><title>Dell Computer, Laptops, Server</title><link>https://sam.gov/opp/a1188367f9664459a43ab162af2d1fd0/view</link>
-<guid isPermaLink="false">a1188367f9664459a43ab162af2d1fd0</guid>
-<pubDate>Thu, 26 Nov 2026 11:00:25 +0000</pubDate>
-<description>Department of Defense - Washington, DC - NAICS 541519 - due Dec 2, 2026 - No Set aside used</description>
 </item><item><title>Pharmacy Patient Workflow Tracking System</title><link>https://sam.gov/opp/a256a1717dc74c16997a65128246ea88/view</link>
 <guid isPermaLink="false">a256a1717dc74c16997a65128246ea88</guid>
 <pubDate>Thu, 26 Nov 2026 11:00:25 +0000</pubDate>
@@ -137,18 +185,10 @@
 <guid isPermaLink="false">a06cb7e77c57455583d85e6d67df2986</guid>
 <pubDate>Wed, 25 Nov 2026 11:01:00 +0000</pubDate>
 <description>Department of Veterans Affairs - Location not listed - NAICS 541512 - due Dec 9, 2026</description>
-</item><item><title>FDIC - Salesforce Enterprise Agreement – Subscription Licenses/Maintenance</title><link>https://sam.gov/opp/b3f6e9dc1a0446138eba98d5ce3c1506/view</link>
-<guid isPermaLink="false">b3f6e9dc1a0446138eba98d5ce3c1506</guid>
-<pubDate>Wed, 25 Nov 2026 11:01:00 +0000</pubDate>
-<description>Federal Deposit Insurance Corporation - Arlington, VA - NAICS 541519 - due Dec 2, 2026 - No Set aside used</description>
 </item><item><title>7A21--Ensocare Automated Discharge Planning Software Licenses and  Support (VA-27-00012936)</title><link>https://sam.gov/opp/b538b31d2baf47089c4e5516cef76f2f/view</link>
 <guid isPermaLink="false">b538b31d2baf47089c4e5516cef76f2f</guid>
 <pubDate>Wed, 25 Nov 2026 11:01:00 +0000</pubDate>
 <description>Department of Veterans Affairs - Location not listed - NAICS 541519 - due Dec 3, 2026</description>
-</item><item><title>7A21--Clinical Monitoring and Intervention Software Solution  (VA-27-00005400)(VA-27-00004276)</title><link>https://sam.gov/opp/cb52298a58dc4971af56bdd5fe2b3a76/view</link>
-<guid isPermaLink="false">cb52298a58dc4971af56bdd5fe2b3a76</guid>
-<pubDate>Wed, 25 Nov 2026 11:01:00 +0000</pubDate>
-<description>Department of Veterans Affairs - Location not listed - NAICS 541519 - due Dec 2, 2026</description>
 </item><item><title>DA10--IT Control and Material Weakness Remediation [TSS  Re-compete] (VA-27-00001285)</title><link>https://sam.gov/opp/cfd2bb292b394e778a636a84f39ca4ef/view</link>
 <guid isPermaLink="false">cfd2bb292b394e778a636a84f39ca4ef</guid>
 <pubDate>Wed, 25 Nov 2026 11:01:00 +0000</pubDate>
@@ -161,44 +201,4 @@
 <guid isPermaLink="false">f3142a61940f44bea4117d2d2bae91fd</guid>
 <pubDate>Wed, 25 Nov 2026 11:01:00 +0000</pubDate>
 <description>Department of Justice - Location not listed - NAICS 541512 - due Dec 24, 2026 - Small Business Set Aside - Total</description>
-</item><item><title>FedRAMP Webex Subscription Maintenance</title><link>https://sam.gov/opp/268d6a6711684f0c984a5affb37f0d95/view</link>
-<guid isPermaLink="false">268d6a6711684f0c984a5affb37f0d95</guid>
-<pubDate>Tue, 24 Nov 2026 11:00:33 +0000</pubDate>
-<description>Federal Deposit Insurance Corporation - Arlington, VA - NAICS 541519 - due Dec 3, 2026 - No Set aside used</description>
-</item><item><title>Pilot Training Transformation Device Support Services IV (PTT DSS IV)</title><link>https://sam.gov/opp/410adbee96db4119a3a44e0fa600cf2c/view</link>
-<guid isPermaLink="false">410adbee96db4119a3a44e0fa600cf2c</guid>
-<pubDate>Tue, 24 Nov 2026 11:00:33 +0000</pubDate>
-<description>Department of Defense - Location not listed - NAICS 541519 - due Dec 4, 2026 - Small Business Set Aside - Total</description>
-</item><item><title>PCI DSS Compliance Validation, Penetration Testing, and ASV Vulnerability Scanning Services</title><link>https://sam.gov/opp/5ed6173d3e954a7e824b7e2513930985/view</link>
-<guid isPermaLink="false">5ed6173d3e954a7e824b7e2513930985</guid>
-<pubDate>Tue, 24 Nov 2026 11:00:33 +0000</pubDate>
-<description>Department of Defense - Fort Lee, VA - NAICS 541519 - due Dec 7, 2026 - No Set aside used</description>
-</item><item><title>FA7014-27-R-PKHB07_HAF AF A3 ALMAS_Sources Sought</title><link>https://sam.gov/opp/6e93d186ea9148bb9065e642bba2093d/view</link>
-<guid isPermaLink="false">6e93d186ea9148bb9065e642bba2093d</guid>
-<pubDate>Tue, 24 Nov 2026 11:00:33 +0000</pubDate>
-<description>Department of Defense - Location not listed - NAICS 541511 - due Dec 7, 2026</description>
-</item><item><title>Mission Enabling Enforcement Services (MEES) -IRS-CI</title><link>https://sam.gov/opp/715697342234472185da32f932a97451/view</link>
-<guid isPermaLink="false">715697342234472185da32f932a97451</guid>
-<pubDate>Tue, 24 Nov 2026 11:00:33 +0000</pubDate>
-<description>Department of the Treasury - DC - NAICS 541512 - due Dec 8, 2026</description>
-</item><item><title>Integrated Biometrics System/Facial Recognition</title><link>https://sam.gov/opp/76e7b4998b3e4463bf6aa979f51a41c4/view</link>
-<guid isPermaLink="false">76e7b4998b3e4463bf6aa979f51a41c4</guid>
-<pubDate>Tue, 24 Nov 2026 11:00:33 +0000</pubDate>
-<description>Department of State - DC - NAICS 541511 - due Dec 11, 2026</description>
-</item><item><title>DA10--Health Services Portfolio Technical Management and Strategic  Solutioning Support (HTMS)</title><link>https://sam.gov/opp/7ca33cb238f948e58e942675e6cae33b/view</link>
-<guid isPermaLink="false">7ca33cb238f948e58e942675e6cae33b</guid>
-<pubDate>Tue, 24 Nov 2026 11:00:33 +0000</pubDate>
-<description>Department of Veterans Affairs - Location not listed - NAICS 541512 - due Dec 7, 2026</description>
-</item><item><title>Sustainment for SRW</title><link>https://sam.gov/opp/8265614e333744cb9145d6e1340483f8/view</link>
-<guid isPermaLink="false">8265614e333744cb9145d6e1340483f8</guid>
-<pubDate>Tue, 24 Nov 2026 11:00:33 +0000</pubDate>
-<description>Department of Defense - VA - NAICS 541519 - due Dec 11, 2026</description>
-</item><item><title>Department of the Air Force Business and Enterprise Systems (BES) Commercial Solutions Opening (CSO)</title><link>https://sam.gov/opp/869163d6ed1a4170a60809a62fd28458/view</link>
-<guid isPermaLink="false">869163d6ed1a4170a60809a62fd28458</guid>
-<pubDate>Tue, 24 Nov 2026 11:00:33 +0000</pubDate>
-<description>Department of Defense - AL - NAICS 541519 - due see notice - No Set aside used</description>
-</item><item><title>36C25527Q0049 - IVX &amp; Cerner to Interface with EHRM</title><link>https://sam.gov/opp/ef0438d3bd8f46a6bbb2e5085994e346/view</link>
-<guid isPermaLink="false">ef0438d3bd8f46a6bbb2e5085994e346</guid>
-<pubDate>Tue, 24 Nov 2026 11:00:33 +0000</pubDate>
-<description>Department of Veterans Affairs - Columbia, MO - NAICS 541519 - due Dec 8, 2026 - Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)</description>
 </item></channel></rss>
