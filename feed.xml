@@ -1,7 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>New federal bids (FedBid.us)</title><link>https://fedbid.us/bids.html</link>
 <description>New federal contract opportunities from SAM.gov, by FedBid.us</description>
-<lastBuildDate>Sun, 06 Dec 2026 17:25:29 +0000</lastBuildDate><item><title>S206--Unarmed Security Guards at Sarasota National Cemetery</title><link>https://sam.gov/opp/ba6a81311c1a4a618b1b34f2a950fab5/view</link>
+<lastBuildDate>Mon, 07 Dec 2026 12:00:12 +0000</lastBuildDate><item><title>Upgrade Lightning Protection System for Munitions Railheads</title><link>https://sam.gov/opp/8b1aed6418eb458488e93d6248b58031/view</link>
+<guid isPermaLink="false">8b1aed6418eb458488e93d6248b58031</guid>
+<pubDate>Mon, 07 Dec 2026 11:00:27 +0000</pubDate>
+<description>Department of Defense - Location not listed - NAICS 236220 - due Jan 6, 2027</description>
+</item><item><title>REPLACEMENT OF HVAC UNITS FOR B606, CFAC</title><link>https://sam.gov/opp/0108d2b54266485a8e339159d389e685/view</link>
+<guid isPermaLink="false">0108d2b54266485a8e339159d389e685</guid>
+<pubDate>Mon, 07 Dec 2026 11:00:27 +0000</pubDate>
+<description>Department of Defense - Changwon, KR-48 - NAICS 238220 - due Dec 22, 2026 - No Set aside used</description>
+</item><item><title>S206--Unarmed Security Guards at Sarasota National Cemetery</title><link>https://sam.gov/opp/ba6a81311c1a4a618b1b34f2a950fab5/view</link>
 <guid isPermaLink="false">ba6a81311c1a4a618b1b34f2a950fab5</guid>
 <pubDate>Sat, 05 Dec 2026 11:00:07 +0000</pubDate>
 <description>Department of Veterans Affairs - Sarasota - NAICS 561612 - due Dec 7, 2026 - Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)</description>
@@ -193,12 +201,4 @@
 <guid isPermaLink="false">3977c30a433e4b63a69b598ad01edc6b</guid>
 <pubDate>Fri, 04 Dec 2026 11:00:19 +0000</pubDate>
 <description>Department of Veterans Affairs - Location not listed - NAICS 238220 - due Dec 10, 2026</description>
-</item><item><title>12445127B0002 AZ Halfmoon Ranch House HVAC Installation</title><link>https://sam.gov/opp/8c960326788f4648b337c4bb322f1000/view</link>
-<guid isPermaLink="false">8c960326788f4648b337c4bb322f1000</guid>
-<pubDate>Fri, 04 Dec 2026 11:00:19 +0000</pubDate>
-<description>Department of Agriculture - Cochise, AZ - NAICS 238220 - due Dec 16, 2026 - Small Business Set Aside - Total</description>
-</item><item><title>Hot Water Heater Repair</title><link>https://sam.gov/opp/922d3a0abe2a487091009c93db2e228d/view</link>
-<guid isPermaLink="false">922d3a0abe2a487091009c93db2e228d</guid>
-<pubDate>Fri, 04 Dec 2026 11:00:19 +0000</pubDate>
-<description>Department of Veterans Affairs - North Hills, CA - NAICS 238220 - due Jan 4, 2027 - Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)</description>
 </item></channel></rss>
