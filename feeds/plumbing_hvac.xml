@@ -1,7 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>New federal plumbing and HVAC bids</title><link>https://fedbid.us/trades/plumbing_hvac.html</link>
 <description>New federal contract opportunities from SAM.gov, by FedBid.us</description>
-<lastBuildDate>Mon, 21 Dec 2026 12:00:04 +0000</lastBuildDate><item><title>HVAC CHILLER VARIABLE FREQUENCY DRIVE (VFD) REPAIR</title><link>https://sam.gov/opp/46885d2e784e45ed95cb62a30fb14671/view</link>
+<lastBuildDate>Tue, 22 Dec 2026 12:00:20 +0000</lastBuildDate><item><title>NMLBS-Annual Fire Inspection 6 Assets</title><link>https://sam.gov/opp/1340c38fb14843669db4840c965326ab/view</link>
+<guid isPermaLink="false">1340c38fb14843669db4840c965326ab</guid>
+<pubDate>Tue, 22 Dec 2026 11:00:35 +0000</pubDate>
+<description>Department of Homeland Security - Ilwaco, WA - NAICS 238220 - due Jan 3, 2027 - Small Business Set Aside - Total</description>
+</item><item><title>HVAC CHILLER VARIABLE FREQUENCY DRIVE (VFD) REPAIR</title><link>https://sam.gov/opp/46885d2e784e45ed95cb62a30fb14671/view</link>
 <guid isPermaLink="false">46885d2e784e45ed95cb62a30fb14671</guid>
 <pubDate>Sat, 19 Dec 2026 11:00:25 +0000</pubDate>
 <description>Department of Defense - NV - NAICS 238220 - due Dec 28, 2026 - Small Business Set Aside - Total</description>
@@ -89,10 +93,6 @@
 <guid isPermaLink="false">ed68d5a5c19d42eea7b47d191d98e6c7</guid>
 <pubDate>Thu, 17 Dec 2026 11:00:25 +0000</pubDate>
 <description>Department of State - Tegucigalpa, HN-FM - NAICS 238220 - due Jan 22, 2027 - No Set aside used</description>
-</item><item><title>PM &amp; CERT BACKFLOW PREVENTION DEVICES</title><link>https://sam.gov/opp/0851729a89b04a60a9bcef25ae914f67/view</link>
-<guid isPermaLink="false">0851729a89b04a60a9bcef25ae914f67</guid>
-<pubDate>Wed, 16 Dec 2026 11:00:14 +0000</pubDate>
-<description>Department of Veterans Affairs - San Diego, CA - NAICS 238220 - due Dec 21, 2026 - Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)</description>
 </item><item><title>Air Conditioner Equipment</title><link>https://sam.gov/opp/148530b9858b4dd8be345b52bf518672/view</link>
 <guid isPermaLink="false">148530b9858b4dd8be345b52bf518672</guid>
 <pubDate>Wed, 16 Dec 2026 11:00:14 +0000</pubDate>
@@ -137,10 +137,6 @@
 <guid isPermaLink="false">d11577505c874cec8e5e2d1e9d848bac</guid>
 <pubDate>Wed, 16 Dec 2026 11:00:14 +0000</pubDate>
 <description>Department of Veterans Affairs - Houston, TX - NAICS 238220 - due Jan 4, 2027 - Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)</description>
-</item><item><title>PM &amp; CERT BACKFLOW PREVENTION DEVICES</title><link>https://sam.gov/opp/0b32ef4f65454165ae5d6b0a40e8eb45/view</link>
-<guid isPermaLink="false">0b32ef4f65454165ae5d6b0a40e8eb45</guid>
-<pubDate>Tue, 15 Dec 2026 11:02:02 +0000</pubDate>
-<description>Department of Veterans Affairs - CA - NAICS 238220 - due Dec 21, 2026 - Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)</description>
 </item><item><title>J045--NEW | CTX Bldg. 94 Toilet and Sink Replacement</title><link>https://sam.gov/opp/4c24c549404e48edbfcf8922c2a94265/view</link>
 <guid isPermaLink="false">4c24c549404e48edbfcf8922c2a94265</guid>
 <pubDate>Tue, 15 Dec 2026 11:02:02 +0000</pubDate>
@@ -201,4 +197,8 @@
 <guid isPermaLink="false">f6829800b96d4b79925863d555968215</guid>
 <pubDate>Thu, 10 Dec 2026 11:01:26 +0000</pubDate>
 <description>Department of Veterans Affairs - Location not listed - NAICS 238220 - due Dec 30, 2026 - Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)</description>
+</item><item><title>CON | Z2DA | REPLACE CHILLER 1 B104 | 580-24-111 | AMEND 001</title><link>https://sam.gov/opp/07ff3b1a51fb45269bfcc677960441a0/view</link>
+<guid isPermaLink="false">07ff3b1a51fb45269bfcc677960441a0</guid>
+<pubDate>Wed, 09 Dec 2026 11:00:24 +0000</pubDate>
+<description>Department of Veterans Affairs - Houston, TX - NAICS 238220 - due Dec 23, 2026 - Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)</description>
 </item></channel></rss>
