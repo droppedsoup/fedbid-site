@@ -15,7 +15,15 @@
   // Referral links (fedbid.us/?r=code): remember the code and hand it to Stripe so both sides get a free month
   var rm = /[?&]r=([0-9a-f]{8})(?:&|$)/.exec(location.search);
   if (rm) store("fb_ref", rm[1]);
-  var ref = store("fb_ref");
+  // Campaign links (?c=w3): lets Stripe show which weekly email a signup came from
+  var cm = /[?&]c=w([1-8])(?:&|$)/.exec(location.search);
+  if (cm) store("fb_camp", "wk" + cm[1]);
+  var ref = store("fb_ref"), camp = store("fb_camp");
+  if (!ref && camp && /^wk[1-8]$/.test(camp)) {
+    $$('a[href^="https://buy.stripe.com/"]').forEach(function (a) {
+      a.href += (a.href.indexOf("?") < 0 ? "?" : "&") + "client_reference_id=" + camp;
+    });
+  }
   if (ref && /^[0-9a-f]{8}$/.test(ref)) {
     $$('a[href^="https://buy.stripe.com/"]').forEach(function (a) {
       a.href += (a.href.indexOf("?") < 0 ? "?" : "&") + "client_reference_id=" + ref;
