@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>New federal IT services bids</title><link>https://fedbid.us/trades/it_services.html</link>
 <description>New federal contract opportunities from SAM.gov, by FedBid.us</description>
-<lastBuildDate>Fri, 25 Dec 2026 12:00:24 +0000</lastBuildDate><item><title>HRD ALLTAX software</title><link>https://sam.gov/opp/03fe5362075e4a9dbdc2a2b90f547028/view</link>
+<lastBuildDate>Sat, 26 Dec 2026 12:00:01 +0000</lastBuildDate><item><title>HRD ALLTAX software</title><link>https://sam.gov/opp/03fe5362075e4a9dbdc2a2b90f547028/view</link>
 <guid isPermaLink="false">03fe5362075e4a9dbdc2a2b90f547028</guid>
 <pubDate>Thu, 24 Dec 2026 11:01:11 +0000</pubDate>
 <description>Department of the Interior - Location not listed - NAICS 541519 - due Jan 25, 2027</description>
@@ -105,10 +105,6 @@
 <guid isPermaLink="false">dbec74ae29ad4ce8a0d46acb34678e2f</guid>
 <pubDate>Sat, 19 Dec 2026 11:00:25 +0000</pubDate>
 <description>Department of Veterans Affairs - Location not listed - NAICS 541519 - due Jan 8, 2027</description>
-</item><item><title>SOURCES SOUGHT: Lansweeper Subscription for Kayenta Health Center</title><link>https://sam.gov/opp/0028ab73aedd4538bfad05064def1470/view</link>
-<guid isPermaLink="false">0028ab73aedd4538bfad05064def1470</guid>
-<pubDate>Fri, 18 Dec 2026 11:00:19 +0000</pubDate>
-<description>Department of Health and Human Services - Kayenta, AZ - NAICS 541519 - due Dec 25, 2026</description>
 </item><item><title>Notice of Intent to Solicit to a Single Source: MILO Warranty</title><link>https://sam.gov/opp/0a8a73823d6948f5bd04107de019066d/view</link>
 <guid isPermaLink="false">0a8a73823d6948f5bd04107de019066d</guid>
 <pubDate>Fri, 18 Dec 2026 11:00:19 +0000</pubDate>
@@ -201,4 +197,8 @@
 <guid isPermaLink="false">088f6208369a47eab0333e156503ed04</guid>
 <pubDate>Sat, 12 Dec 2026 11:00:19 +0000</pubDate>
 <description>Department of Defense - New Boston, NH - NAICS 541512 - due Jan 15, 2027 - Small Business Set Aside - Total</description>
+</item><item><title>Etech System Software for Laundry CTX</title><link>https://sam.gov/opp/217da09241d24182adbefabf58ecf971/view</link>
+<guid isPermaLink="false">217da09241d24182adbefabf58ecf971</guid>
+<pubDate>Sat, 12 Dec 2026 11:00:19 +0000</pubDate>
+<description>Department of Veterans Affairs - Temple, TX - NAICS 541512 - due Jan 7, 2027 - Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)</description>
 </item></channel></rss>
