@@ -1,7 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>New federal bids (FedBid.us)</title><link>https://fedbid.us/bids.html</link>
 <description>New federal contract opportunities from SAM.gov, by FedBid.us</description>
-<lastBuildDate>Sun, 27 Dec 2026 12:00:27 +0000</lastBuildDate><item><title>Defense Supply Center Richmond(DSCR) B201 Restroom C117 and C121 Renovation</title><link>https://sam.gov/opp/492c34a79cf7461086ab40714462a74e/view</link>
+<lastBuildDate>Mon, 28 Dec 2026 12:00:07 +0000</lastBuildDate><item><title>SOLICITATION W912GB27RA005: LTESM-C Expansion Powidz, Poland</title><link>https://sam.gov/opp/688c44089dd641aa966febeb903cf062/view</link>
+<guid isPermaLink="false">688c44089dd641aa966febeb903cf062</guid>
+<pubDate>Mon, 28 Dec 2026 11:01:20 +0000</pubDate>
+<description>Department of Defense - Location not listed - NAICS 236220 - due Jan 22, 2027</description>
+</item><item><title>Building 714 Interior Office Renovation</title><link>https://sam.gov/opp/74311e2ca0fd4f3092e19ef6a786a25c/view</link>
+<guid isPermaLink="false">74311e2ca0fd4f3092e19ef6a786a25c</guid>
+<pubDate>Mon, 28 Dec 2026 11:01:20 +0000</pubDate>
+<description>Department of Defense - Fussa - NAICS 236220 - due Jan 29, 2027 - No Set aside used</description>
+</item><item><title>Defense Supply Center Richmond(DSCR) B201 Restroom C117 and C121 Renovation</title><link>https://sam.gov/opp/492c34a79cf7461086ab40714462a74e/view</link>
 <guid isPermaLink="false">492c34a79cf7461086ab40714462a74e</guid>
 <pubDate>Sun, 27 Dec 2026 11:01:12 +0000</pubDate>
 <description>Department of Defense - VA - NAICS 236220 - due Jan 15, 2027 - Small Business Set Aside - Total</description>
@@ -193,12 +201,4 @@
 <guid isPermaLink="false">17cffdc354e34d04b202ee7c0615004a</guid>
 <pubDate>Wed, 23 Dec 2026 11:00:16 +0000</pubDate>
 <description>Department of Veterans Affairs - Location not listed - NAICS 236220 - due Jan 14, 2027</description>
-</item><item><title>Seismic Retrofit of the Historic Union Station in Tacoma, WA</title><link>https://sam.gov/opp/308c47cde6c24ec7beef65517ed09297/view</link>
-<guid isPermaLink="false">308c47cde6c24ec7beef65517ed09297</guid>
-<pubDate>Wed, 23 Dec 2026 11:00:16 +0000</pubDate>
-<description>General Services Administration - Tacoma, WA - NAICS 236220 - due Jan 11, 2027 - No Set aside used</description>
-</item><item><title>Sources Sought New Athletic Fieldhouse United States Merchant Marine Academy Kings Point NY.</title><link>https://sam.gov/opp/387d2c81abef4c67b2df39b50bcd0269/view</link>
-<guid isPermaLink="false">387d2c81abef4c67b2df39b50bcd0269</guid>
-<pubDate>Wed, 23 Dec 2026 11:00:16 +0000</pubDate>
-<description>Department of Defense - Kings Point, NY - NAICS 236220 - due Jan 7, 2027</description>
 </item></channel></rss>
