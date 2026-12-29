@@ -1,7 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>New federal IT services bids</title><link>https://fedbid.us/trades/it_services.html</link>
 <description>New federal contract opportunities from SAM.gov, by FedBid.us</description>
-<lastBuildDate>Mon, 28 Dec 2026 12:00:07 +0000</lastBuildDate><item><title>HRD ALLTAX software</title><link>https://sam.gov/opp/03fe5362075e4a9dbdc2a2b90f547028/view</link>
+<lastBuildDate>Tue, 29 Dec 2026 12:00:20 +0000</lastBuildDate><item><title>RFI for Egypt C4I System Modernization</title><link>https://sam.gov/opp/0ef9fa004d2b4e7987a3d62296bcca16/view</link>
+<guid isPermaLink="false">0ef9fa004d2b4e7987a3d62296bcca16</guid>
+<pubDate>Tue, 29 Dec 2026 11:01:07 +0000</pubDate>
+<description>Department of Defense - Cairo - NAICS 541512 - due Jan 13, 2027</description>
+</item><item><title>DA01--VA.gov - Content Management System and Accelerated  Publishing - New Task Order (VA-27-00015908)</title><link>https://sam.gov/opp/93cf6821eb8d4f67afe8ee8057eafc18/view</link>
+<guid isPermaLink="false">93cf6821eb8d4f67afe8ee8057eafc18</guid>
+<pubDate>Tue, 29 Dec 2026 11:01:07 +0000</pubDate>
+<description>Department of Veterans Affairs - Location not listed - NAICS 541519 - due Dec 30, 2026</description>
+</item><item><title>Request for Information and Capabilities (RFI) for Identity Resolution and a Persistent Unique Identifier</title><link>https://sam.gov/opp/d10c3b8dd6d945f78d49227d024bd023/view</link>
+<guid isPermaLink="false">d10c3b8dd6d945f78d49227d024bd023</guid>
+<pubDate>Tue, 29 Dec 2026 11:01:07 +0000</pubDate>
+<description>Railroad Retirement Board - Chicago, IL - NAICS 541512 - due Jan 14, 2027</description>
+</item><item><title>HRD ALLTAX software</title><link>https://sam.gov/opp/03fe5362075e4a9dbdc2a2b90f547028/view</link>
 <guid isPermaLink="false">03fe5362075e4a9dbdc2a2b90f547028</guid>
 <pubDate>Thu, 24 Dec 2026 11:01:11 +0000</pubDate>
 <description>Department of the Interior - Location not listed - NAICS 541519 - due Jan 25, 2027</description>
@@ -137,10 +149,6 @@
 <guid isPermaLink="false">a5e29c7651ee4a0a81941620813ad658</guid>
 <pubDate>Fri, 18 Dec 2026 11:00:19 +0000</pubDate>
 <description>Department of Veterans Affairs - Location not listed - NAICS 541519 - due Jan 4, 2027</description>
-</item><item><title>Fountainhead</title><link>https://sam.gov/opp/f55f08d66f9b49309f2f08d55cd33bf7/view</link>
-<guid isPermaLink="false">f55f08d66f9b49309f2f08d55cd33bf7</guid>
-<pubDate>Fri, 18 Dec 2026 11:00:19 +0000</pubDate>
-<description>Department of Justice - Location not listed - NAICS 541512 - due Dec 28, 2026</description>
 </item><item><title>Enterprise Visibility and Management of Operating and Support Cost (EVAMOSC) Support Services</title><link>https://sam.gov/opp/09925e35bf3d4f42bf77ef9b021a4238/view</link>
 <guid isPermaLink="false">09925e35bf3d4f42bf77ef9b021a4238</guid>
 <pubDate>Thu, 17 Dec 2026 11:00:25 +0000</pubDate>
@@ -173,10 +181,6 @@
 <guid isPermaLink="false">e5b97b8fedf64bd382c2ae11706f9a74</guid>
 <pubDate>Thu, 17 Dec 2026 11:00:25 +0000</pubDate>
 <description>Court Services and Offender Supervision Agency - Washington, DC - NAICS 541519 - due Dec 30, 2026 - Small Business Set Aside - Total</description>
-</item><item><title>Hardware Maintenance Support; Hewlitt Packard &amp; Dell Server Platforms</title><link>https://sam.gov/opp/0f8e768c5d6849d995d65803a99cb5dc/view</link>
-<guid isPermaLink="false">0f8e768c5d6849d995d65803a99cb5dc</guid>
-<pubDate>Wed, 16 Dec 2026 11:00:14 +0000</pubDate>
-<description>Department of Defense - Camp Pendleton, CA - NAICS 541519 - due Dec 28, 2026 - Small Business Set Aside - Total</description>
 </item><item><title>7E20--Workstations PCs and Microsoft Office LTSC Standard 2024  License</title><link>https://sam.gov/opp/2cae12c029b74a929796d3fa1830122d/view</link>
 <guid isPermaLink="false">2cae12c029b74a929796d3fa1830122d</guid>
 <pubDate>Wed, 16 Dec 2026 11:00:14 +0000</pubDate>
@@ -197,8 +201,4 @@
 <guid isPermaLink="false">088f6208369a47eab0333e156503ed04</guid>
 <pubDate>Sat, 12 Dec 2026 11:00:19 +0000</pubDate>
 <description>Department of Defense - New Boston, NH - NAICS 541512 - due Jan 15, 2027 - Small Business Set Aside - Total</description>
-</item><item><title>Etech System Software for Laundry CTX</title><link>https://sam.gov/opp/217da09241d24182adbefabf58ecf971/view</link>
-<guid isPermaLink="false">217da09241d24182adbefabf58ecf971</guid>
-<pubDate>Sat, 12 Dec 2026 11:00:19 +0000</pubDate>
-<description>Department of Veterans Affairs - Temple, TX - NAICS 541512 - due Jan 7, 2027 - Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)</description>
 </item></channel></rss>
